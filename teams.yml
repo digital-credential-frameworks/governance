@@ -111,6 +111,7 @@ teams:
   - name: security-managers
     maintainers:
       - ryjones
+    members:
       - SeanBohan
   - name: vcx-maintainers
     maintainers:
