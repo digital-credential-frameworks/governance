@@ -13,6 +13,13 @@ teams:
       - thiagoromanos
       - TimoGlastra
       - WadeBarnes
+  - name: askar-admins
+    maintainers:
+      - andrewwhitehead
+    members:
+      - swcurran
+      - TimoGlastra
+      - WadeBarnes
   - name: askar-maintainers
     maintainers:
       - swcurran
@@ -37,6 +44,9 @@ teams:
       - MacDeluca
       - MosCD3
       - thiagoromanos
+  - name: credo-admins
+    maintainers:
+      - TimoGlastra
   - name: credo-ts-maintainers
     maintainers:
       - genaris
@@ -61,6 +71,22 @@ teams:
       - KimEbert42
       - PatStLouis
       - WadeBarnes
+  - name: didcomm-committers
+    maintainers:
+      - swcurran
+    members:
+      - andrewwhitehead
+      - dbluhm
+      - esune
+      - ianco
+      - jamshale
+      - TheTechmage
+      - TimoGlastra
+      - WadeBarnes
+  - name: didcomm-mediator-credo-admin
+    maintainers:
+      - jleach
+      - TimoGlastra
   - name: didcomm-mediator-credo-maintainers
     maintainers:
       - jleach
@@ -82,6 +108,10 @@ teams:
       - ryjones
     members:
       - thelinuxfoundation
+  - name: security-managers
+    maintainers:
+      - ryjones
+      - SeanBohan
   - name: vcx-maintainers
     maintainers:
       - ryjones
@@ -94,11 +124,15 @@ repositories:
     visibility: public
   - name: askar
     teams:
+      askar-admins: admin
       askar-maintainers: maintain
+      security-managers: read
     visibility: public
   - name: askar-wrapper-javascript
     teams:
+      askar-admins: admin
       askar-maintainers: maintain
+      security-managers: read
     visibility: public
   - name: bifold-wallet
     teams:
@@ -106,24 +140,36 @@ repositories:
     visibility: public
   - name: credo-ts
     teams:
+      credo-admins: admin
       credo-ts-maintainers: maintain
+      security-managers: read
     visibility: public
   - name: credo-ts-didcomm-ext
     teams:
+      credo-admins: admin
       credo-ts-maintainers: maintain
+      security-managers: read
     visibility: public
   - name: credo-ts-docs
     teams:
+      credo-admins: admin
       credo-ts-maintainers: maintain
+      security-managers: read
     visibility: public
   - name: credo-ts-ext
     teams:
+      credo-admins: admin
       credo-ts-maintainers: maintain
+      security-managers: read
     visibility: public
   - name: didcomm-mediator-credo
     teams:
+      credo-admins: admin
+      didcomm-mediator-credo-admin: admin
       credo-ts-maintainers: maintain
       didcomm-mediator-credo-maintainers: maintain
+      didcomm-committers: write
+      security-managers: read
     visibility: public
   - name: governance
     teams:
