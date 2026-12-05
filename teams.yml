@@ -78,9 +78,37 @@ repositories:
     teams:
       lfdt-staff: maintain
     visibility: public
+  - name: askar
+    teams:
+      askar-maintainers: maintain
+    visibility: public
+  - name: askar-wrapper-javascript
+    teams:
+      askar-maintainers: maintain
+    visibility: public
   - name: bifold-wallet
     teams:
       bifold-maintainers: maintain
+    visibility: public
+  - name: credo-ts
+    teams:
+      credo-ts-maintainers: maintain
+    visibility: public
+  - name: credo-ts-didcomm-ext
+    teams:
+      credo-ts-maintainers: maintain
+    visibility: public
+  - name: credo-ts-docs
+    teams:
+      credo-ts-maintainers: maintain
+    visibility: public
+  - name: credo-ts-ext
+    teams:
+      credo-ts-maintainers: maintain
+    visibility: public
+  - name: didcomm-mediator-credo
+    teams:
+      credo-ts-maintainers: maintain
     visibility: public
   - name: governance
     teams:
