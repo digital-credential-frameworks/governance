@@ -61,6 +61,20 @@ teams:
       - KimEbert42
       - PatStLouis
       - WadeBarnes
+  - name: didcomm-mediator-credo-maintainers
+    maintainers:
+      - jleach
+      - TimoGlastra
+    members:
+      - al-rosenthal
+      - bryce-mcmath
+      - cvarjao
+      - esune
+      - genaris
+      - GHkrishna
+      - jamshale
+      - loneil
+      - sairanjit
   - name: lfdt-staff
     maintainers:
       - jwagantall
@@ -109,6 +123,7 @@ repositories:
   - name: didcomm-mediator-credo
     teams:
       credo-ts-maintainers: maintain
+      didcomm-mediator-credo-maintainers: maintain
     visibility: public
   - name: governance
     teams:
