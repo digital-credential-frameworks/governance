@@ -72,6 +72,14 @@ teams:
       - KimEbert42
       - PatStLouis
       - WadeBarnes
+  - name: didcomm-admins
+    maintainers:
+      - dbluhm
+    members:
+      - andrewwhitehead
+      - swcurran
+      - TimoGlastra
+      - WadeBarnes
   - name: didcomm-committers
     maintainers:
       - swcurran
@@ -83,6 +91,15 @@ teams:
       - jamshale
       - TheTechmage
       - TimoGlastra
+      - WadeBarnes
+  - name: didcomm-contributors
+    maintainers:
+      - swcurran
+    members:
+      - dbluhm
+      - esune
+      - ianco
+      - jamshale
       - WadeBarnes
   - name: didcomm-mediator-credo-admin
     maintainers:
@@ -170,10 +187,24 @@ repositories:
   - name: didcomm-mediator-credo
     teams:
       credo-admins: admin
-      didcomm-mediator-credo-admin: admin
       credo-ts-maintainers: maintain
-      didcomm-mediator-credo-maintainers: maintain
       didcomm-committers: write
+      didcomm-mediator-credo-admin: admin
+      didcomm-mediator-credo-maintainers: maintain
+      security-managers: read
+    visibility: public
+  - name: didcomm-mediator-service
+    teams:
+      didcomm-admins: admin
+      didcomm-committers: maintain
+      didcomm-contributors: read
+      security-managers: read
+    visibility: public
+  - name: didcomm-mediator-socketdock
+    teams:
+      didcomm-admins: admin
+      didcomm-committers: maintain
+      didcomm-contributors: read
       security-managers: read
     visibility: public
   - name: governance
