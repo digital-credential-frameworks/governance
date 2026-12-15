@@ -1,4 +1,22 @@
 teams:
+  - name: acapy-admins
+    maintainers:
+      - swcurran
+    members:
+      - andrewwhitehead
+      - esune
+      - TimoGlastra
+      - WadeBarnes
+  - name: acapy-contributors
+    maintainers:
+      - swcurran
+    members:
+      - esune
+      - Gavinok
+      - jamshale
+      - loneil
+      - TheTechmage
+      - WadeBarnes
   - name: acapy-maintainers
     maintainers:
       - swcurran
@@ -139,6 +157,29 @@ teams:
       - jamshale
       - loneil
       - sairanjit
+  - name: interop-test-harness-admins
+    maintainers:
+      - swcurran
+    members:
+      - nodlesh
+  - name: interop-test-harness-committers
+    maintainers:
+      - PatStLouis
+      - swcurran
+    members:
+      - AmarjeetAkv
+      - genaris
+      - gmulhearn
+      - ianco
+      - jamshale
+      - Jsyro
+      - KimEbert42
+      - lauravuo
+      - mirgee
+      - nodlesh
+      - tdiesler
+      - usingtechnology
+      - WadeBarnes
   - name: lfdt-staff
     maintainers:
       - jwagantall
@@ -160,6 +201,41 @@ repositories:
   - name: .github
     teams:
       lfdt-staff: maintain
+      security-managers: read
+    visibility: public
+  - name: acapy
+    teams:
+      acapy-admins: admin
+      acapy-contributors: read
+      acapy-maintainers: maintain
+      security-managers: read
+    visibility: public
+  - name: acapy-endorser-service
+    teams:
+      acapy-admins: admin
+      acapy-contributors: read
+      acapy-maintainers: maintain
+      security-managers: read
+    visibility: public
+  - name: acapy-plugins
+    teams:
+      acapy-admins: admin
+      acapy-contributors: read
+      acapy-maintainers: maintain
+      security-managers: read
+    visibility: public
+  - name: acapy-tools
+    teams:
+      acapy-admins: admin
+      acapy-contributors: read
+      acapy-maintainers: maintain
+      security-managers: read
+    visibility: public
+  - name: acapy-vc-authn-oidc
+    teams:
+      acapy-admins: admin
+      acapy-contributors: triage
+      acapy-maintainers: maintain
       security-managers: read
     visibility: public
   - name: akrida
@@ -238,6 +314,15 @@ repositories:
   - name: governance
     teams:
       lfdt-staff: maintain
+      security-managers: read
+    visibility: public
+  - name: interop-test-harness
+    teams:
+      acapy-maintainers: maintain
+      credo-ts-maintainers: maintain
+      dcf-testing-maintainers: maintain
+      interop-test-harness-admins: admin
+      interop-test-harness-committers: maintain
       security-managers: read
     visibility: public
   - name: vcx
