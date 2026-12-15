@@ -170,6 +170,13 @@ teams:
       - jamshale
       - loneil
       - sairanjit
+  - name: helm-charts-admins
+    maintainers:
+      - esune
+    members:
+      - i5okie
+      - swcurran
+      - WadeBarnes
   - name: interop-test-harness-admins
     maintainers:
       - swcurran
@@ -365,6 +372,12 @@ repositories:
     visibility: public
   - name: governance
     teams:
+      lfdt-staff: maintain
+      security-managers: read
+    visibility: public
+  - name: helm-charts
+    teams:
+      helm-charts-admins: admin
       lfdt-staff: maintain
       security-managers: read
     visibility: public
