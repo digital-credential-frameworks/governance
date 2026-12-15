@@ -33,6 +33,13 @@ teams:
       - TimoGlastra
       - WadeBarnes
       - weiiv
+  - name: acapy-me-maintainers
+    maintainers:
+      - swcurran
+    members:
+      - Athan13
+      - dbluhm
+      - esune
   - name: akrida-admins
     maintainers:
       - KimEbert42
@@ -187,6 +194,19 @@ teams:
       - ryjones
     members:
       - thelinuxfoundation
+  - name: mobile-wallet-test-harness-admins
+    maintainers:
+      - al-rosenthal
+    members:
+      - nodlesh
+  - name: mobile-wallet-test-harness-committers
+    maintainers:
+      - al-rosenthal
+    members:
+      - AmarjeetAkv
+      - KimEbert42
+      - nodlesh
+      - PatStLouis
   - name: security-managers
     maintainers:
       - ryjones
@@ -210,11 +230,26 @@ repositories:
       acapy-maintainers: maintain
       security-managers: read
     visibility: public
+  - name: acapy-controllers
+    teams:
+      acapy-admins: admin
+      acapy-contributors: read
+      acapy-maintainers: maintain
+      security-managers: read
+    visibility: public
   - name: acapy-endorser-service
     teams:
       acapy-admins: admin
       acapy-contributors: read
       acapy-maintainers: maintain
+      security-managers: read
+    visibility: public
+  - name: acapy-minimal-example
+    teams:
+      acapy-admins: admin
+      acapy-contributors: read
+      acapy-maintainers: maintain
+      acapy-me-maintainers: maintain
       security-managers: read
     visibility: public
   - name: acapy-plugins
@@ -288,6 +323,17 @@ repositories:
       credo-ts-maintainers: maintain
       security-managers: read
     visibility: public
+  - name: dcf-testing
+    teams:
+      akrida-admins: admin
+      akrida-committers: write
+      dcf-testing-maintainers: maintain
+      interop-test-harness-admins: admin
+      interop-test-harness-committers: write
+      mobile-wallet-test-harness-admins: admin
+      mobile-wallet-test-harness-committers: write
+      security-managers: read
+    visibility: public
   - name: didcomm-mediator-credo
     teams:
       credo-admins: admin
@@ -323,6 +369,13 @@ repositories:
       dcf-testing-maintainers: maintain
       interop-test-harness-admins: admin
       interop-test-harness-committers: maintain
+      security-managers: read
+    visibility: public
+  - name: mobile-wallet-test-harness
+    teams:
+      bifold-maintainers: maintain
+      mobile-wallet-test-harness-admins: admin
+      mobile-wallet-test-harness-committers: maintain
       security-managers: read
     visibility: public
   - name: vcx
