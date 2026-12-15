@@ -11,8 +11,27 @@ teams:
       - loneil
       - PatStLouis
       - thiagoromanos
+      - timbl-ont
       - TimoGlastra
       - WadeBarnes
+      - weiiv
+  - name: akrida-admins
+    maintainers:
+      - KimEbert42
+    members:
+      - nodlesh
+      - swcurran
+  - name: akrida-committers
+    maintainers:
+      - KimEbert42
+    members:
+      - AmarjeetAkv
+      - anwalker293
+      - dbluhm
+      - GHkrishna
+      - loneil
+      - nodlesh
+      - PatStLouis
   - name: askar-admins
     maintainers:
       - andrewwhitehead
@@ -141,6 +160,15 @@ repositories:
   - name: .github
     teams:
       lfdt-staff: maintain
+      security-managers: read
+    visibility: public
+  - name: akrida
+    teams:
+      acapy-maintainers: maintain
+      akrida-admins: admin
+      akrida-committers: maintain
+      credo-ts-maintainers: maintain
+      dcf-testing-maintainers: maintain
       security-managers: read
     visibility: public
   - name: askar
