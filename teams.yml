@@ -379,6 +379,7 @@ repositories:
     visibility: public
   - name: mobile-wallet-test-harness
     teams:
+      bifold-admins: admin
       bifold-maintainers: maintain
       mobile-wallet-test-harness-admins: admin
       mobile-wallet-test-harness-committers: maintain
