@@ -76,23 +76,24 @@ teams:
       - WadeBarnes
   - name: bifold-admins
     maintainers:
-      - jleach
-      - cvarjao
       - bryce-mcmath
+      - cvarjao
+      - jleach
+    members: []
   - name: bifold-maintainers
     maintainers:
-      - jleach
-      - bryce-mcmath
       - al-rosenthal
+      - bryce-mcmath
+      - jleach
     members:
       - amanji
       - cvarjao
       - fc-santos
       - jcdrouin21
       - KjartanE
+      - LippaC-OPS
       - MacDeluca
       - MosCD3
-      - LippaC-OPS
       - thiagoromanos
   - name: credo-admins
     maintainers:
@@ -250,6 +251,13 @@ repositories:
       acapy-maintainers: maintain
       security-managers: read
     visibility: public
+  - name: acapy-didcomm-mediator
+    teams:
+      acapy-admins: admin
+      acapy-maintainers: maintain
+      acapy-contributors: read
+      security-managers: read
+    visibility: public
   - name: acapy-endorser-service
     teams:
       acapy-admins: admin
@@ -354,13 +362,6 @@ repositories:
       didcomm-committers: write
       didcomm-mediator-credo-admin: admin
       didcomm-mediator-credo-maintainers: maintain
-      security-managers: read
-    visibility: public
-  - name: didcomm-mediator-service
-    teams:
-      didcomm-admins: admin
-      didcomm-committers: maintain
-      didcomm-contributors: read
       security-managers: read
     visibility: public
   - name: didcomm-mediator-socketdock
